@@ -1,21 +1,28 @@
-# Amazon Product Review Sentiment Analysis
+# Amazon Sentiment Analysis (NLP)
 
 ## Overview
-This project uses Natural Language Processing (NLP) to analyze Amazon product reviews and classify sentiment as positive, negative, or neutral.
+This project performs sentiment analysis on Amazon product reviews using Natural Language Processing techniques.
 
-It also includes similarity analysis between product reviews using spaCy word embeddings.
+It also includes semantic similarity analysis between reviews.
 
 ---
 
 ## Dataset
-Amazon product reviews dataset including:
+Amazon product review dataset including:
 - Review text
-- Ratings
 - Product metadata
 
 ---
 
-## Tools & Technologies
+## Methodology
+- Text preprocessing (tokenization, stopword removal)
+- Sentiment classification using polarity scoring
+- Positive / Negative / Neutral classification
+- Similarity analysis using word vectors
+
+---
+
+## Tools
 - Python
 - spaCy (en_core_web_lg)
 - spaCyTextBlob
@@ -23,17 +30,8 @@ Amazon product reviews dataset including:
 
 ---
 
-## Methodology
-- Text preprocessing (stopword removal, tokenization)
-- Sentiment analysis using polarity scoring
-- Classification into positive/negative/neutral
-- Semantic similarity using word vectors
-
----
-
-## Results
-- Successfully classifies sentiment with rule-based NLP
-- Demonstrates semantic similarity between reviews
+## Key Insight
+Reviews can be grouped into sentiment categories and compared semantically for similarity.
 
 ---
 
